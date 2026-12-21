@@ -1,5 +1,7 @@
 # UADG-WS
 
+[Read in English](README.en.md)
+
 Guia web sobre acessibilidade digital para pessoas idosas. Reúne orientações e exemplos interativos para explorar barreiras comuns no uso de interfaces.
 
 ## Objetivo
@@ -19,6 +21,8 @@ O site é estático. As páginas usam HTML, com estilos em `style.css` e intera�
 ## Como acessar
 
 Em uma cópia local do repositório, abra `index.html` em um navegador. A compatibilidade de recursos como leitura em voz alta depende do navegador e do dispositivo.
+
+[Abra a demonstração hospedada](https://site-phi-blond-98.vercel.app).
 
 ## Estado atual e limitações
 
